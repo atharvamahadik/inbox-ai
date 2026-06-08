@@ -1,0 +1,8 @@
+.env
+venv/
+chroma_db/
+mlruns/
+__pycache__/
+data/emails.mbox
+.DS_Store
+*.pyc
